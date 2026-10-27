@@ -12,8 +12,8 @@
 - Data Visualization
 
 ## Projects
-📌 Data Analyst Job Market Dashboard (Power BI)
-📌 Netflix Data Analysis (SQL + Power BI)
+📌 AI skill demand tracker Dashboard (Power BI)
+📌 Blinkit sales analysis (SQL + Power BI+python)
 
 
 ## Connect With Me
