@@ -2,7 +2,9 @@
 
 # Hi, I'm Nidhi Jangde 👋
 
-### Data Analyst | Power BI · SQL · Python · Excel · Procurement Analytics
+### Data Analyst | Data Science & Machine Learning | Business & Retention Analytics
+
+**SQL · Python · Power BI · Advanced Excel · Scikit-learn**
 
 📍 Nagpur, Maharashtra, India
 
@@ -17,13 +19,13 @@
 
 ## 🙋‍♀️ About Me
 
-Junior Data Analyst at **VividNex Innovations** with 1+ year of experience turning raw business and procurement data into clear, executive-ready insights. I work across **SQL, Python, Power BI, and Excel**, and partner with Sales, Operations, Finance, and Marketing teams to support faster, data-driven decisions.
+Data analyst and data science professional with internship experience in both **business analytics** and **machine learning & AI**. I turn large datasets into executive-ready insights using SQL, Python, Power BI (DAX), Tableau, and Excel, and I build predictive ML models in Python.
 
-- 📊 Built **10+ interactive Power BI dashboards** with DAX and Power Query
-- ⚙️ Automated data prep across **5+ data sources**, cutting manual effort by **40%** (about 8 hrs/week)
-- 🚀 Improved SQL query speed by **35%** and reduced dashboard load time by **25%**
-- ✅ Maintained **99%+ data accuracy** through cleaning, validation, and reconciliation
-- 🎓 BCA (CGPA 8.18/10) | IBM Data Engineering Professional Certificate
+- 📉 Modeled **GRR (86.4%), NRR (108.2%), and logo churn** across 1,200 enterprise B2B accounts (**$110M** contract value)
+- 🚨 Built a 90-day **client health score** that isolated **$6.8M in revenue at risk**
+- 🤖 Built and compared **supervised ML models** (regression and classification) with Scikit-learn
+- ✅ Reduced data discrepancies and errors by **25%+** through validation and reconciliation
+- 🎓 BCA (CGPA 8.18/10) | ML & AI certified
 
 ---
 
@@ -31,97 +33,100 @@ Junior Data Analyst at **VividNex Innovations** with 1+ year of experience turni
 
 <div align="center">
 
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
-![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
-![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 </div>
 
 | Area | Skills |
 |------|--------|
-| **Business Intelligence** | Power BI, DAX, Power Query, KPI Dashboards, Data Modeling, Data Storytelling |
-| **Excel & MIS Reporting** | Pivot Tables, VLOOKUP, XLOOKUP, Power Pivot, VBA, Macros, Ad-hoc Reporting |
-| **SQL** | MySQL, CTEs, Window Functions, Joins, Subqueries |
-| **Python** | Pandas, NumPy, Seaborn, Matplotlib |
-| **Procurement Analytics** | Spend, Purchase Orders, Vendor Performance, Pricing, Cost and Lead-Time Analysis, Purchasing Trends |
-| **EDA, ML & DL** | Exploratory Data Analysis, Statistical Analysis, Feature Engineering, Supervised and Unsupervised Learning, Model Evaluation, Neural Networks |
-| **ETL & Data Quality** | Data Cleaning, Transformation, Validation, Reconciliation, Data Warehousing, Data Integration |
-| **Power Platform** | Power Automate (Cloud and Approval Flows), Power Apps (Canvas Apps) |
-| **Other Tools** | Tableau, Google Sheets, PySpark, Spark SQL, BigQuery, Git, GitHub, VS Code, Jupyter Notebook |
+| **🤖 AI & Machine Learning** | Supervised Learning (Regression, Classification), Predictive Modeling, Scikit-learn, Feature Engineering, Data Preprocessing, Model Training & Evaluation, Cross-Validation, Statistical Modeling |
+| **Languages & Databases** | SQL (Joins, CTEs, Window Functions, Subqueries), Python (Pandas, NumPy, SciPy, Matplotlib, Seaborn), SQL Server, PostgreSQL, MySQL |
+| **BI & Visualization** | Power BI (DAX, Power Query, Data Modeling, Star Schema), Tableau, Dashboard Development, KPI Tracking, Data Storytelling |
+| **Analytics & Statistics** | EDA, Hypothesis Testing, Regression & Correlation, Trend & Variance Analysis, Churn & Retention Analysis (GRR, NRR), Procurement & Spend Analytics |
+| **Excel & Office** | Pivot Tables, XLOOKUP, Power Pivot, VBA/Macros, PowerPoint Executive Decks, MIS Reporting |
+| **CS Fundamentals** | Data Structures & Algorithms, DBMS, Problem Solving |
+| **Data Quality** | Cleaning, Validation, Reconciliation, QA, Data Governance, ETL/ELT Fundamentals |
+| **Collaboration & Tools** | Stakeholder Management, Requirements Gathering, Git, GitHub, Power Automate; working knowledge of PySpark, Spark SQL, BigQuery |
 
 ---
 
 ## 🚀 Featured Projects
 
-### 📌 Blinkit Data Analysis and Power BI Dashboard
-**Tools:** Power BI · DAX · Power Query · Data Modeling
+### 📉 Enterprise Client Retention & Churn Analysis
+**Tools:** SQL · Python · Power BI · Advanced Excel
+🔗 [github.com/nidhijangde09/b2b-client-retention-churn-analysis](https://github.com/nidhijangde09/b2b-client-retention-churn-analysis)
 
-A 6-page end-to-end report for a quick-commerce platform that unifies orders, products, customers, inventory, delivery, marketing, and feedback data in a star-style model.
-
-- Built DAX measures and a date dimension to track **AOV, payment mix, delivery SLA compliance, stock-out risk, campaign ROAS, and sentiment**
-- Found that digital payments dominate order value, push-notification campaigns deliver higher ROAS than broad awareness channels, and delay reasons point to delivery bottlenecks
-
-🔗 [View Project](#) *(add link)*
-
----
-
-### 📌 AI Skill Demand Tracker
-**Tools:** Python · SQL · Power BI · EDA
-
-Analysis of **5,000 job postings** covering 10 AI and data skills across 4 experience levels and 10 locations.
-
-- **Python** is the #1 skill (2,849 mentions); **Machine Learning** is the top AI skill (2,714 mentions)
-- Data & Analytics roles had 4,904 mentions versus 4,354 for AI/ML
-- Interactive dashboard with KPI cards, skill rankings, an AI/ML vs Analytics split, and location views
-
-🔗 [View Project](#) *(add link)*
+- Built SQL models (CTEs, window functions) for **GRR 86.4%, NRR 108.2%, and Logo Churn** across 1,200 B2B accounts (**$110M**)
+- Engineered a **90-day Client Health Score** (seat utilization, login frequency, service touchpoints) that flagged **$6.8M at risk** 180 days before contract expiry
+- Found seat utilization below 40% to be the #1 churn driver (**r = -0.85**, 3.8x higher non-renewal probability)
+- Delivered a 3-page Power BI executive dashboard with custom DAX and cohort matrices
 
 ---
 
-### 📌 Sales Performance Dashboard (2017–2020)
-**Tools:** Python · SQL · Power BI · DAX
+### 🤖 Mental Health Score Predictor (AI / ML)
+**Tools:** Python · Pandas · NumPy · Scikit-learn · FastAPI
+🔗 [github.com/nidhijangde09/Mental-Health-Score-Predictor](https://github.com/nidhijangde09/Mental-Health-Score-Predictor)
 
-Cleaned multi-year sales data with Pandas, aggregated it in SQL, and built a Power BI dashboard with DAX KPIs and year/month slicers.
+- End-to-end ML project predicting a mental health score from lifestyle factors (sleep, social media use, study hours, physical activity, stress level)
+- Ran EDA, then trained and compared multiple regression models to pick the best performer
+- 🔧 *In progress:* FastAPI backend and a simple web app that returns a predicted score
 
-- Uncovered **986.57M revenue on 2M units sold**
-- Identified **Delhi NCR** as the top market (520.72M revenue) and spotted a revenue decline toward mid-2020
-- Enabled drill-down by market, customer, and product
+---
 
-🔗 [View Project](#) *(add link)*
+### 📊 AI Skill Demand Tracker
+**Tools:** Python · SQL · Pandas · Seaborn · Power BI
+🔗 [github.com/nidhijangde09/AI-Skill-Demand-Tracker](https://github.com/nidhijangde09/AI-Skill-Demand-Tracker)
+
+- Analyzed **5,000+ job postings** across 10 AI/data skills, 4 experience levels, and 10 locations
+- **Python** and **Machine Learning** came out as the most in-demand skills
+
+---
+
+### More Projects
+- 🛒 **Blinkit Data Analysis & Power BI Dashboard:** 6-page report on orders, delivery SLA, campaign ROAS, and sentiment (Power BI, DAX, Power Query)
+- 💰 **Sales Performance Dashboard 2017–2020:** Python + SQL + Power BI dashboard covering 986.57M revenue across 2M units
 
 ---
 
 ## 💼 Experience
 
-**Junior Data Analyst**, VividNex Innovations, Nagpur *(Jun 2025 – Present)*
-Procurement and business analytics, SQL reporting, Power BI dashboards, and Python/ETL automation.
+**Data Science Intern (Machine Learning & AI)**, AiBrix *(Oct 2025 – Sep 2026)*
+- Built and trained supervised ML models (regression and classification) with Pandas, NumPy, and Scikit-learn
+- Cleaned data (missing values, duplicates, outliers, encoding) and engineered features
+- Compared algorithms using train-test split and cross-validation to select the best model
+- Documented experiments in Jupyter and managed code on GitHub
 
-**Data Analyst Intern**, VividNex Innovations, Nagpur *(Jan 2025 – May 2025)*
-Built Power BI and Excel MIS reports across 3 business units on 100,000+ records, reduced reporting errors by 30%, and saved 6 hrs/week with Power Query and VBA automation.
+**Data Analyst Intern**, VividNex Innovations, Nagpur *(Aug 2024 – Apr 2025)*
+- Built executive MIS reports and KPI dashboards in Power BI, Excel, and Tableau
+- Analyzed procurement data (spend, POs, vendor scorecards, pricing variance, lead times) to surface cost-reduction opportunities
+- Cut data discrepancies and errors by **25%+** through SQL validation and reconciliation
+- Automated weekly and monthly reports with Excel, Power Pivot, macros, and SQL
 
 ---
 
 ## 🎓 Education & Certifications
 
-- **BCA**, SNDT Mumbai University, Nagpur: CGPA 8.18/10 (2022 – 2025)
-- **IBM Data Engineering Professional Certificate**, IBM / Coursera (2025)
-- **Data Science with Machine Learning and AI**, Skillians
-- **Full Stack Web Development**, Road to Code
+- **BCA**, SNDT Women's University, Nagpur: CGPA 8.18/10 (2022 – 2025)
+- **Data Science in Machine Learning & AI**, Skillians Tech (1-year program)
+- **Full Stack Web Development**, Road to Code (1-year program)
 
 ---
 
-## 🔄 My Data Workflow
+## 🔄 My Workflow
 
 ```
-Raw Data → Clean & Validate (Python / Excel) → Query (SQL) → Model & Visualize (Power BI) → Insights
+Raw Data → Clean & Validate → EDA → SQL / Feature Engineering → ML Models / Power BI → Insights
 ```
 
 ---
@@ -139,7 +144,7 @@ Raw Data → Clean & Validate (Python / Excel) → Query (SQL) → Model & Visua
 
 ## 📫 Let's Connect
 
-Open to data analyst roles and collaborations. Reach out anytime.
+Open to data analyst and data science opportunities.
 
 - 💼 **LinkedIn:** [linkedin.com/in/nidhijangde](https://www.linkedin.com/in/nidhijangde)
 - 📧 **Email:** [nidhijangde19@gmail.com](mailto:nidhijangde19@gmail.com)
